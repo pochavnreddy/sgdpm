@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;900&display=swap');
+
+:root {
+    --primary-color: #24AAE1;
+    --primary-hover-color: #1a8eb6;
+    --btn-primary: #24AAE1;
+    --btn-secondary: #1E94C4;
+    --secondary-color: #103E52;
+    --background-light: #f8f9fa;
+    --error-color: #FF4423;
+    --success-color: #28c76f;
+    --warning-color: #ffd84d;
+    --card-border: #ededed;
+    --row-bg: #fafafa;
+    --text-color: #333;
+    --secondary-text-color: #555;
+    --background-color: #ffffff;
+    --input-border-color: #ccc;
+    --border-color: #ccc;
+    --border-radius: 5px;
+    --white: #ffffff;
+    --text-dark: #000000;
+    --shadow: 0 6px 18px rgba(0,0,0,0.08);
+    --stat-card-shadow: 0 6px 18px rgba(15,20,25,0.04);
+    --muted: #8e8e8e;
+    --font-family: 'Lato', sans-serif;
+    --font-small: 10px;
+    --font-medium: 14px;
+    --font-large: 18px;
+    --font-xlarge: 24px;
+}
